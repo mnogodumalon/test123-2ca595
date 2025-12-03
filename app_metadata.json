@@ -1,0 +1,67 @@
+{
+  "appgroup_id": "68b7415dd2bba752b58be2cb",
+  "appgroup_name": "Gartenparty Anmeldung",
+  "apps": {
+    "gaeste_anmeldung": {
+      "app_id": "68b7414ffd4008b20c21893a",
+      "name": "G\u00e4ste Anmeldung",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "anzahl_personen": {
+          "identifier": "anzahl_personen",
+          "label": "Anzahl Personen",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "besondere_wuensche": {
+          "identifier": "besondere_wuensche",
+          "label": "Besondere W\u00fcnsche oder Allergien",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "bestaetigung": {
+          "identifier": "bestaetigung",
+          "label": "Ich best\u00e4tige meine Teilnahme an der Gartenparty",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "G\u00e4ste Anmeldung"
+    ]
+  }
+}
